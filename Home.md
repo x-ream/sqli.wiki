@@ -1,1 +1,1 @@
-SQLI 简单的SQL拼接接口
+SQLI 简单的SQL拼接
