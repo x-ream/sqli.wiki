@@ -11,7 +11,7 @@
 
 ## 特有概念
    ResultMapRepository仅仅支持连表查询
-   如果单表查询返回ResultMap, Repository的定义方法如下：
-        @Repository
-        public interface FooRepository extends BaseRepository<Foo>, ResultMapRepository {}
+   如果单表查询返回ResultMap, Repository的定义方法如下：</b>
+        @Repository</b>
+        public interface FooRepository extends BaseRepository<Foo>, ResultMapRepository {}</b>
    单表查询Repository，如果仅仅继承ResultMapRepository, 将无法正确mapping
