@@ -11,8 +11,8 @@
    1. 如果某个属性名和某个类名(首字母小写后)相同, 它们的mapping值必须相同, 建议java实体类里不出现某个属性名=某个类名(首字母小写后), 启动时检查, 遇到则抛出NotSupportedException
    2. 表名的别名不能是某个类名(首字母小写后)，运行时遇到则抛出NotSupportedException
 
-## 应用于已有的持久层框架
-   1. 如果正在使用Spring框架, 可以直接使用[io.xream.x7](https://github.com/x-ream/x7)项目, 或按照x7项目的结构整合进自己的项目
+## 应用于当前的框架
+   1. 如果正在使用Spring框架, 可以直接使用[io.xream.x7](https://github.com/x-ream/x7)项目, 或按照x7项目的结构整合进当前的框架
    2. 如果只使用SQLI的SQL拼接构建接口, 只需要引入[sqli/sqli-builder](https://github.com/x-ream/sqli/tree/master/sqli-builder)即可
    3. 如果不使用Spring或不使用Spring-JdbcTemplate, 需要实现JdbcWrapper接口, 参照[x7/x7-repo/spring-jdbc-template-plus](https://github.com/x-ream/x7/tree/master/x7-repo/x7-jdbc-template-plus)
 
