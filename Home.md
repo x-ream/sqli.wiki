@@ -14,5 +14,5 @@
 ## 应用于当前的框架
    1. 如果正在使用Spring框架, 可以直接使用[io.xream.x7](https://github.com/x-ream/x7)项目, 或按照x7项目的结构整合进当前的框架
    2. 如果只使用SQLI的SQL拼接构建接口, 只需要引入[sqli/sqli-builder](https://github.com/x-ream/sqli/tree/master/sqli-builder)即可
-   3. 如果不使用Spring或不使用Spring-JdbcTemplate, 需要实现`{io.xream.sqli.spi.}`JdbcHelper接口, 参照[x7/x7-repo/spring-jdbc-template-plus](https://github.com/x-ream/x7/tree/master/x7-repo/x7-jdbc-template-plus)
+   3. 如果不使用Spring或不使用Spring-JdbcTemplate, 需要实现`{io.xream.sqli.spi.JdbcHelper}`接口, 参照[x7/x7-repo/spring-jdbc-template-plus](https://github.com/x-ream/x7/tree/master/x7-repo/x7-jdbc-template-plus)
 
